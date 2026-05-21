@@ -1,0 +1,16 @@
+/*
+  All styles are embedded directly in index.html for offline compatibility.
+  This file is kept for reference/editing purposes.
+  
+  To customise colours, open index.html and edit the :root block:
+  
+  :root {
+    --accent: #a78bfa;   purple
+    --green:  #34d399;   teal green
+    --pink:   #f472b6;   pink
+    --blue:   #60a5fa;   blue
+    --bg:     #0a0a0f;   page background
+    --text:   #f0eeff;   primary text
+    --muted:  #9490b8;   secondary text
+  }
+*/
